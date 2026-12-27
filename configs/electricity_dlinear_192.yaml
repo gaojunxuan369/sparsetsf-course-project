@@ -1,0 +1,12 @@
+batch_size: 128
+channels: 321
+data_path: data/raw/electricity.csv
+dataset: Electricity
+device: auto
+epochs: 30
+experiment_name: electricity_formal
+learning_rate: 0.02
+patience: 5
+period_len: 24
+pred_len: 192
+seq_len: 720

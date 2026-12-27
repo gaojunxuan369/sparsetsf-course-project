@@ -1,0 +1,14 @@
+experiment_name: etth1_sparse_linear
+dataset: ETTh1
+data_path: data/raw/ETTh1.csv
+seq_len: 720
+pred_len: 336
+period_len: 24
+channels: 7
+model_type: linear
+hidden_dim: 64
+batch_size: 256
+epochs: 30
+learning_rate: 0.02
+seeds: [42, 3407, 2026]
+device: auto

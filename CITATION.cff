@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "SparseTSF Reproduction and State-Aware Extension"
+message: "If you use this course project, cite the project report and the original SparseTSF paper."
+type: software
+authors:
+  - family-names: 高
+    given-names: 俊轩
+    affiliation: "2024级软件工程4班"
+  - family-names: 尤
+    given-names: 凯楠
+    affiliation: "2024级软件工程4班"
+version: 1.0.0
+date-released: "2026-12-26"
+license: Apache-2.0
+references:
+  - type: article
+    authors:
+      - family-names: Lin
+        given-names: Shiyu
+    title: "SparseTSF: Modeling Long-term Time Series Forecasting with 1k Parameters"
+    year: 2024
+    journal: "Proceedings of the 41st International Conference on Machine Learning"

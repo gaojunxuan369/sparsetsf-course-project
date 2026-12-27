@@ -1,0 +1,11 @@
+experiment_name: etth1_smoke
+dataset: ETTh1
+data_path: data/raw/ETTh1.csv
+seq_len: 96
+pred_len: 96
+period_len: 24
+channels: 7
+batch_size: 256
+epochs: 1
+learning_rate: 0.02
+device: auto

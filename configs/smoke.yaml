@@ -1,0 +1,13 @@
+experiment_name: smoke_etth1
+dataset: synthetic
+seq_len: 24
+pred_len: 12
+period_len: 6
+channels: 2
+model_type: linear
+hidden_dim: 8
+batch_size: 4
+epochs: 1
+learning_rate: 0.01
+seed: 42
+device: auto
